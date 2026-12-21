@@ -24,6 +24,7 @@ archlinux.c3sl.ufpr.br
 archlinux.ccns.ncku.edu.tw
 archlinux.cs.nycu.edu.tw
 archlinux.datagr.am
+archlinux.dynamict.se
 archlinux.gay
 archlinux.grena.ge
 archlinux.interhost.co.il
@@ -325,7 +326,6 @@ mirrors.acm.wpi.edu
 mirrors.aliyun.com
 mirrors.aminvakil.com
 mirrors.atlas.net.co
-mirrors.atviras.lt
 mirrors.bfsu.edu.cn
 mirrors.bloomu.edu
 mirrors.cat.net
